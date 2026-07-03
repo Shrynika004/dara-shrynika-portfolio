@@ -88,7 +88,7 @@ const Contact = () => {
               <div className="space-y-6">
 
                 <a
-                  href="https://www.linkedin.com/in/dara-shrynika-a41a11370/"
+                  href="https://www.linkedin.com/in/dara-shrynika/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="block bg-[#334155] p-5 rounded-xl hover:bg-purple-600 transition duration-300"
