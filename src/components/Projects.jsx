@@ -3,10 +3,10 @@ import React from 'react';
 const Projects = () => {
   const projects = [
     {
-      title: 'Pixel Dreams: Generating Realistic Faces with VAE',
+      title: 'AI Resume Screener | Python, NLP, Scikit-learn, Flask',
       description:
-        'Developed a Variational Autoencoder (VAE) model to generate realistic human face images using deep learning techniques and image datasets.',
-      tech: ['Python', 'Deep Learning', 'VAE', 'TensorFlow'],
+        'An AI-powered application that evaluates resumes against job requirements and ranks candidates based on skill matching and relevance.',
+      tech: [Python, Scikit-learn, Pandas, Flask, HTML, CSS, Git, GitHub],
     },
     {
       title: 'PCOS Detection Using Transformer Models',
