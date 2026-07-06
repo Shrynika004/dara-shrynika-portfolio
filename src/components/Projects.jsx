@@ -6,7 +6,7 @@ const Projects = () => {
       title: 'AI Resume Screener | Python, NLP, Scikit-learn, Flask',
       description:
         'An AI-powered application that evaluates resumes against job requirements and ranks candidates based on skill matching and relevance.',
-      tech: [Python, Scikit-learn, Pandas, Flask, HTML, CSS, Git, GitHub],
+      tech: ['Python', 'Scikit-learn', 'Pandas', 'Flask', 'HTML', 'CSS', 'Git','GitHub'],
     },
     {
       title: 'PCOS Detection Using Transformer Models',
